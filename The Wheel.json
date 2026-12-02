@@ -1552,7 +1552,7 @@
 				"deafened",
 				"exhaustion"
 			],
-			"cr": "5",
+			"cr": "4",
 			"trait": [
 				{
 					"name": "False Appearance",
@@ -1583,7 +1583,7 @@
 				{
 					"name": "Slam",
 					"entries": [
-						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage."
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage."
 					]
 				},
 				{
