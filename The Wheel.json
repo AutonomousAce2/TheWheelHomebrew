@@ -1504,7 +1504,151 @@
 			"conditionInflict": [
 				"blinded"
 			]
+		},
+		{
+			"name": "Strangler Mound",
+			"source": "TheWheel",
+			"size": [
+				"L"
+			],
+			"type": "plant",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 136,
+				"formula": "16d10 + 48"
+			},
+			"speed": {
+				"walk": 20,
+				"climb": 40
+			},
+			"str": 18,
+			"dex": 8,
+			"con": 16,
+			"int": 5,
+			"wis": 10,
+			"cha": 5,
+			"skill": {
+				"stealth": "+2"
+			},
+			"senses": [
+				"blindsight 60 ft. (blind beyond this radius)"
+			],
+			"passive": 10,
+			"vulnerable": [
+				"fire"
+			],
+			"conditionImmune": [
+				"blinded",
+				"deafened",
+				"exhaustion"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "False Appearance",
+					"entries": [
+						"While the strangler mound remains motionless, it is indistinguishable from a normal cluster of vines."
+					]
+				},
+				{
+					"name": "Leaper",
+					"entries": [
+						"The strangler mound's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start."
+					]
+				},
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"The strangler mound can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The strangler mound makes two slam attacks. If both attacks hit a Medium or smaller target, the target is {@condition grappled} (escape {@dc 14}), and the shambling mound uses its Engulf on it."
+					]
+				},
+				{
+					"name": "Slam",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage."
+					]
+				},
+				{
+					"name": "Engulf",
+					"entries": [
+						"The strangler mound engulfs a Medium or smaller creature {@condition grappled} by it. The engulfed target is {@condition blinded}, {@condition restrained}, and unable to breathe, and it must succeed on a {@dc 14} Constitution saving throw at the start of each of the mound's turns or take 13 ({@damage 2d8 + 4}) bludgeoning damage. If the mound moves, the engulfed target moves with it. The mound can have only one creature engulfed at a time."
+					]
+				}
+			],
+			"environment": [
+				"forest",
+				"swamp"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": ""
+			},
+			"traitTags": [
+				"Damage Absorption",
+				"False Appearance",
+				"Spider Climb"
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"B"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"blinded",
+				"grappled",
+				"restrained"
+			],
+			"savingThrowForced": [
+				"constitution"
+			],
+			"hasFluff": true,
+			"hasFluffImages": false,
+			"fluff": {
+				"entries": [
+					{
+						"type": "entries",
+						"entries": [
+							{
+								"type": "entries",
+								"entries": [
+									"Native to the Dense Woodlands, strangler mounds are predatory living plants that find their homes hidden in the branches of tall trees. Naturally disguised to appear as vines and ivy wrapped around a tree, they prey upon unsuspecting birds, and occasionally, flying humanoids. They are a common threat to the denizens of Ground's Release, leaping from their hiding places to capture an Aarakocra or an Owlin in mid-air and strangle them, allowing their bodies to break down into nutrients the mounds need to survive."
+								]
+							},
+							{
+								"type": "entries",
+								"entries": [
+									"While some claim that the strangler mounds were created by magic, others say they are simply natural creatures. The sapience of strangler mounds is an occasional topic of debate amongst the scholars of the Kingdom of Flower and Claw. For reasons unknown to any, strangler mounds never cross the territorial borders of Nettleburg, leaving its citizens unharrassed by the creatures."
+								]
+							}
+						]
+					}
+				]
+			}
 		}
-		
 	]
 }
